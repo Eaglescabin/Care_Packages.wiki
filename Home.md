@@ -8,4 +8,4 @@ Please let us know in the [Discord](https://discord.gg/hKeDPcwCGx) if we've miss
 
 Go here for the tutorial: [installation guide](https://github.com/Eaglescabin/Care-Packages/blob/main/CarePackages_Guide%20v1.1.pdf) (click right to download it)
 
-Go here for the new config.json: [Config.json](https://github.com/Eaglescabin/Care-Packages/blob/main/config.json) 
+Go here for the new config.json: [Config.json](https://github.com/Eaglescabin/Care-Packages/blob/main/config.json) (click right to download it)
