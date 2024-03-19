@@ -6,6 +6,6 @@ In here you can find the tutorial on how to properly configure the mod.
 
 Please let us know in the [Discord](https://discord.gg/hKeDPcwCGx) if we've missed anything.
 
-Go here for the tutorial: [installation guide](https://github.com/Eaglescabin/Care-Packages/blob/main/CarePackages_Guide%20v1.1.pdf) 
+Go here for the tutorial: [installation guide](https://github.com/Eaglescabin/Care-Packages/blob/main/CarePackages_Guide%20v1.1.pdf) (click right to download it)
 
 Go here for the new config.json: [Config.json](https://github.com/Eaglescabin/Care-Packages/blob/main/config.json) 
