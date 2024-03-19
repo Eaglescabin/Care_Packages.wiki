@@ -4,9 +4,9 @@ In here you can find the tutorial on how to properly configure the mod.
 
 Please let us know in the [Discord](https://discord.gg/hKeDPcwCGx) if we've missed anything.
 
+``
 
 
-
-Go here for the tutorial: [tutorial](https://discord.gg/hKeDPcwCGx)
+Go here for the tutorial: [installation guide](https://github.com/Eaglescabin/Care-Packages/blob/main/config.json) 
 
 Go here for the new config.json: [Config.json](https://github.com/Eaglescabin/Care-Packages/blob/main/config.json) 
