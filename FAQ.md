@@ -1,8 +1,8 @@
 ### Care Packages v2 - FAQ
 
-Q: xxxx
+Q: 
 
-A: cccc
+A: 
 
 
 
