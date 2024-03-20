@@ -1,9 +1,9 @@
 ### Care Packages v2 - FAQ
 
-Q: When I open the installation guide on Github I only see the first 5 pages, where's the rest?
+Q: 
 
-A: Click on page 5 on the button More Pages 
+A: 
 
-![image](https://i.imgur.com/aQZfpSn.png)
+
 
 
