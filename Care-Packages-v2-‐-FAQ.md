@@ -8,8 +8,8 @@
 
 2.	What does the FAILED TO FIND VALID DROP LOCATION TO USE FOR RUN: 1 in the ’script_yyyy-mm-dd_hh-mm-ss.log’  means?
 
-        This can mean several things; the coordinates are wrong or another event is going on at the location but most likely it is skipping the chosen  
-        location due to LocationHistoryCheckRange setting. 
+        This can mean several things; the coordinates are wrong or another event is going on at the location but most 
+        likely it is skipping the chosen location due to LocationHistoryCheckRange setting. 
 
 3.	Even though I chose randomness it turns out that that is not always the case: 
 
