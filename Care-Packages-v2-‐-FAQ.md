@@ -23,6 +23,12 @@
 
         Unfortunately something we can't do anything about.
 
+6.	Some large weapons are missing from the crate: 
+
+        If the size of the item is too large, length wise, like a big gun, it will not spawn in either. 
+        Remember ‘DayZ’ does not rotate items in a inventory.
+        Therefore: put weapons & other big items at the beginning of your list. Followed by the smaller items.
+
 
 
 
