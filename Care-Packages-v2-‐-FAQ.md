@@ -19,11 +19,7 @@
 
         No, not in this version.
 
-5.	The markers on the map from previous drops do not disappear fast enough: 
-
-        Unfortunately something we can't do anything about.
-
-6.	Some large weapons are missing from the crate: 
+5.	Some large weapons are missing from the crate: 
 
         If the size of the item is too large, length wise, like a big gun, it will not spawn in either. 
         Remember ‘DayZ’ does not rotate items in a inventory.
